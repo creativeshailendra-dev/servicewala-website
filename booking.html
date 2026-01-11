@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Booking Screen">
+    <title>Booking Screen</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- comman header-->
+     <header class="app-header">
+        <span class="icon"><img src="image/back.svg" alt="back icon"></span>
+        <h1 class="title">Booking</h1>
+     </header>
+     <!-- booking screen wrapper-->
+      <main class="booking-screen">
+        <!-- section1-->
+         <section class="booking-service-summary">
+            <div>
+                <h2 class="booking-service-title">
+                    Electrician Service
+                </h2>
+                <p class="booking-service-desc">
+                    Wiring, switch repair & light fittings
+                </p>
+                
+            </div>
+         </section>
+         <!-- address section2-->
+          <section class="booking-section">
+            <h3 class="booking-label"> Service Address</h3>
+            <input class="booking-input" type="text" placeholder="Enter your address">
+          </section>
+          <!-- date & time section3 -->
+           <section class="booking-section">
+            <h3 class="booking-label">Preferred Time</h3>
+            <div class="booking-option-row">
+                <button class="booking-option
+                active">Today</button>
+                <button class="booking-option">Tomorrow</button>
+            </div>
+            <div class="booking-option-row">
+                <button class="booking-option
+                active">Within 2 hours</button>
+                <button class="booking-option">Schedule</button>
+            </div>
+            
+           </section>
+           <!-- contact section4-->
+            <section class="booking-section">
+                <h3 class="booking-label">Contact Details</h3>
+                <input class="booking-input" type="text" placeholder="Full name">
+                <input class="booking-input" type="tel" placeholder="Mobile Number">
+            </section>
+
+            <!-- payment section5-->
+             <section class="booking-section">
+                <h3 class="booking-label">Payment Method</h3>
+                <label class="booking-radio">
+                    <input type="radio" name="payment" checked>
+                    <span>Cash after service</span>
+                </label>
+                <label class="booking-radio">
+                    <input type="radio" name="payment">
+                    <span>UPI / Online Payment</span>
+                </label>
+             </section>
+             
+
+      </main>
+      <!-- sticky cta button niche-->
+       <footer class="sticky-cta">
+        <div class="booking-total">
+            <span>Total</span>
+            <strong>₹299</strong>
+        </div>
+        <button class="btn btn-primary">Confirm Booking</button>
+       </footer>
+    
+</body>
+</html>
